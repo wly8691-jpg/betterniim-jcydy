@@ -3,8 +3,9 @@
 > **Modified copy (2026-12-26).** This fork adds a JCYDY (精臣云打印) template
 > importer — `Sources/BetterNiimUI/Models/JcydyTemplate.swift`, a picker entry in
 > `Sources/BetterNiimUI/Views/LibraryView.swift`, and an unsigned-IPA CI workflow
-> (`.github/workflows/ios-unsigned-ipa.yml`). Personal, non-commercial use only,
-> under the original Source First License 1.1 (see `LICENSE.md`).
+> (`.github/workflows/ios-unsigned-ipa.yml`). Installing the unsigned IPA on an
+> iPhone: see [docs/INSTALL-IOS.md](docs/INSTALL-IOS.md). Personal, non-commercial
+> use only, under the original Source First License 1.1 (see `LICENSE.md`).
 
 A native SwiftUI app for designing and printing labels on NIIMBOT printers,
 from iPhone, iPad and Mac.
@@ -105,6 +106,7 @@ docs/               Protocol notes, testing procedure, contributor guides.
 | [PROTOCOL.md](docs/PROTOCOL.md) | What the wire actually carries, read off a real B1 |
 | [PRINTERS.md](docs/PRINTERS.md) | The registry, its three sources, and what a tier means |
 | [BUILDING.md](docs/BUILDING.md) | Building, signing, and the `bnctl` harness |
+| [INSTALL-IOS.md](docs/INSTALL-IOS.md) | Installing the unsigned IPA on an iPhone with a free Apple ID |
 | [TESTING.md](docs/TESTING.md) | The four layers, and how to qualify a printer |
 | [ARTWORK.md](docs/ARTWORK.md) | 19,148 drawings, their licences, and French search |
 | [FONTS.md](docs/FONTS.md) | The twelve faces and why each is there |
