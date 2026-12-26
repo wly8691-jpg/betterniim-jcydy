@@ -121,9 +121,22 @@ enum JcydyTemplateImporter {
     private static func textContent(from element: Element) -> TextContent {
         let styles = (element.fontStyle ?? []).map { $0.lowercased() }
         let field = (element.fieldName ?? "").trimmingCharacters(in: .whitespacesAndNewlines)
-        let string = field.isEmpty ? (element.value ?? "") : "{{\(field)}}"
+        let fieldUsable = !field.isEmpty && !field.contains("|") && !field.contains("{") && !field.contains("}")
+        let value = element.value ?? ""
+        let string: String
+        if !fieldUsable {
+            string = value
+        } else if value.isEmpty || value.contains("|") || value.contains("{") || value.contains("}") {
+            string = "{{\(field)}}"
+        } else {
+            // Use the placeholder's fallback syntax so a label with no data rows still
+            // shows the template's sample text instead of a literal {{field}}.
+            string = "{{\(field)|\(value)}}"
+        }
+        // No usable font size in the JSON: leave it nil so autoShrink sizes to the frame
+        // instead of asking for 0 pt and drawing nothing.
         let sizeMM = element.fontSize ?? 0
-        let sizePT = sizeMM * 72.0 / 25.4
+        let sizePT: Double? = sizeMM > 0 ? sizeMM * 72.0 / 25.4 : nil
 
         return TextContent(
             string: string,
@@ -147,9 +160,10 @@ enum JcydyTemplateImporter {
     }
 
     private static func barcodeContent(from element: Element) -> BarcodeContent {
-        BarcodeContent(
-            value: element.value ?? "",
-            symbology: symbology(from: element.codeType),
+        let value = element.value ?? ""
+        return BarcodeContent(
+            value: value,
+            symbology: symbology(from: element.codeType, value: value),
             showsText: true,
             textFontSize: (element.fontSize ?? 2) * 72.0 / 25.4,
             barHeightFraction: 0.75,
@@ -173,10 +187,16 @@ enum JcydyTemplateImporter {
         }
     }
 
-    private static func symbology(from codeType: Int?) -> BarcodeSymbology {
-        switch codeType {
-        case 24: .ean13          // 已确认（value 为 13 位数字）
-        default: .code128        // 未确认的 codeType 一律回落
+    private static func symbology(from codeType: Int?, value: String) -> BarcodeSymbology {
+        if codeType == 24 {
+            // EAN-13 only accepts 12 or 13 digits; anything else would fail to render
+            // silently, so let those fall back to Code 128.
+            let digits = value.filter(\.isNumber)
+            let stripped = value.filter { !$0.isWhitespace && $0 != "-" }
+            if digits.count == stripped.count, digits.count == 12 || digits.count == 13 {
+                return .ean13
+            }
         }
+        return .code128        // 未确认的 codeType 一律回落
     }
 }

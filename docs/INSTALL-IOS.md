@@ -61,10 +61,12 @@ What the importer maps, and what it skips:
 
 - `text` → text element; `barcode` → barcode; `qrcode` / `qr_code` / `qr` → QR code.
 - Other element types (image, table, shape, line, date, serial) are skipped for now.
-- `codeType` 24 is treated as EAN-13; every other barcode code type falls back to Code 128.
-- A text element with a non-empty `fieldName` becomes the placeholder `{{fieldName}}`.
-  The imported label has no data rows yet, so it prints the placeholder literally
-  until you supply values or edit the text.
+- `codeType` 24 is treated as EAN-13 when the value is 12 or 13 digits; every other
+  barcode code type falls back to Code 128.
+- A text element with a non-empty `fieldName` becomes the placeholder
+  `{{fieldName|sample}}`, where `sample` is the template's `value`: with no data
+  rows it prints the sample text, and once you supply the field it prints your data.
+- A text element without a usable `fontSize` leaves the size automatic (fit to frame).
 - `paperType` is read as a NIIMBOT label type byte. This mapping has not been
   checked against a physical JCYDY template print; treat it as a guess.
 
