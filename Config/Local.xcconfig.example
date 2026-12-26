@@ -1,0 +1,6 @@
+// Copy to Config/Local.xcconfig to build for a device or for TestFlight.
+// That file is gitignored; nothing machine-specific is ever committed.
+
+BN_TEAM_ID = ABCDE12345
+BN_CODE_SIGN_STYLE = Automatic
+BN_CODE_SIGN_IDENTITY = Apple Development

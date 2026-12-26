@@ -1,0 +1,26 @@
+// Signing, kept out of the tracked project file.
+//
+// A fresh clone builds and runs with no Apple Developer account: the app is
+// ad-hoc signed, which is enough for the simulator and for running the Mac app
+// locally, including its Bluetooth access.
+//
+// To build for a device or for TestFlight, create Config/Local.xcconfig
+// (gitignored) with your team and manual signing turned off:
+//
+//     BN_TEAM_ID = ABCDE12345
+//     BN_CODE_SIGN_STYLE = Automatic
+//     BN_CODE_SIGN_IDENTITY = Apple Development
+//
+// See docs/BUILDING.md.
+
+// Defaults first, then the override: in an xcconfig the last assignment wins,
+// so an `#include?` placed above these would be silently undone by them.
+BN_TEAM_ID =
+BN_CODE_SIGN_STYLE = Manual
+BN_CODE_SIGN_IDENTITY = -
+
+#include? "Local.xcconfig"
+
+DEVELOPMENT_TEAM = $(BN_TEAM_ID)
+CODE_SIGN_STYLE = $(BN_CODE_SIGN_STYLE)
+CODE_SIGN_IDENTITY = $(BN_CODE_SIGN_IDENTITY)

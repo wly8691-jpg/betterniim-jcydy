@@ -1,0 +1,2170 @@
+{
+  "schemaVersion": 1,
+  "note": "Adding a printer means adding one entry here. See docs/PRINTERS.md.",
+  "models": [
+    {
+      "model": "A1_PRO",
+      "displayName": "A1 Pro",
+      "ids": [
+        7424
+      ],
+      "dpi": 300,
+      "printDirection": "left",
+      "printheadPixels": 296,
+      "paperTypes": [
+        "perforated",
+        "continuous"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 25.0,
+      "maxLengthMM": 120.0,
+      "defaultLabelWidthMM": 25.0,
+      "defaultLabelHeightMM": 38.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 270
+    },
+    {
+      "model": "A20",
+      "displayName": "A20",
+      "ids": [
+        2817
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 400,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 50.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "A203",
+      "displayName": "A203",
+      "ids": [
+        2818
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 400,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 50.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "A63",
+      "displayName": "A63",
+      "ids": [
+        2054
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 851,
+      "paperTypes": [
+        "withGaps",
+        "transparent",
+        "black"
+      ],
+      "densityMin": 1,
+      "densityMax": 15,
+      "densityDefault": 10,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 72.0,
+      "maxLengthMM": 240.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "A8",
+      "displayName": "A8",
+      "ids": [
+        256
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 576,
+      "paperTypes": [
+        "black",
+        "withGaps",
+        "continuous"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "leading",
+      "printableWidthMM": 72.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "A8_P",
+      "displayName": "A8 P",
+      "ids": [
+        273
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 576,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 72.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B1",
+      "displayName": "B1",
+      "ids": [
+        4096
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "verified",
+      "printAlignment": "centre",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B11",
+      "displayName": "B11",
+      "ids": [
+        51457
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "perforated",
+        "transparent"
+      ],
+      "densityMin": 6,
+      "densityMax": 15,
+      "densityDefault": 10,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "trailing",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B16",
+      "displayName": "B16",
+      "ids": [
+        1792
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 96,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 3,
+      "densityDefault": 2,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 100.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 12.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 270
+    },
+    {
+      "model": "B18",
+      "displayName": "B18",
+      "ids": [
+        3584
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 96,
+      "paperTypes": [
+        "withGaps",
+        "transparent",
+        "blackMarkGap",
+        "heatShrinkTube",
+        "continuous"
+      ],
+      "densityMin": 1,
+      "densityMax": 3,
+      "densityDefault": 2,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 120.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 12.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "B18S",
+      "displayName": "B18S",
+      "ids": [
+        3585
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 96,
+      "paperTypes": [
+        "withGaps",
+        "transparent",
+        "blackMarkGap",
+        "heatShrinkTube",
+        "continuous"
+      ],
+      "densityMin": 1,
+      "densityMax": 3,
+      "densityDefault": 2,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 120.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 12.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "B1_PRO",
+      "displayName": "B1 Pro",
+      "ids": [
+        4097
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 567,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "d110mV4",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B1_SE",
+      "displayName": "B1 SE",
+      "ids": [
+        4098
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 350.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B2",
+      "displayName": "B2",
+      "ids": [
+        6913
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B203",
+      "displayName": "B203",
+      "ids": [
+        2816
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 400,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 50.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B21",
+      "displayName": "B21",
+      "ids": [
+        768
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b21V1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "leading",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B21S",
+      "displayName": "B21S",
+      "ids": [
+        777
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "d110",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B21S_C2B",
+      "displayName": "B21S C2B",
+      "ids": [
+        776
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "d110",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B21_C2B",
+      "displayName": "B21 C2B",
+      "ids": [
+        771,
+        775
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "continuous",
+        "transparent",
+        "black"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B21_L2B",
+      "displayName": "B21 L2B",
+      "ids": [
+        769
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b21L2B",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "leading",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B21_PRO",
+      "displayName": "B21 Pro",
+      "ids": [
+        785
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 591,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "d110mV4",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 50.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B2_PRO",
+      "displayName": "B2 Pro",
+      "ids": [
+        6912
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 567,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B3",
+      "displayName": "B3",
+      "ids": [
+        52993
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 600,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "leading",
+      "printableWidthMM": 75.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B31",
+      "displayName": "B31",
+      "ids": [
+        5632
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 600,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 75.0,
+      "maxLengthMM": 350.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B32",
+      "displayName": "B32",
+      "ids": [
+        2049
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 851,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 15,
+      "densityDefault": 10,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 72.0,
+      "maxLengthMM": 240.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B32R",
+      "displayName": "B32R",
+      "ids": [
+        2050
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 851,
+      "paperTypes": [
+        "withGaps"
+      ],
+      "densityMin": 1,
+      "densityMax": 15,
+      "densityDefault": 10,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 72.0,
+      "maxLengthMM": 240.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B3S",
+      "displayName": "B3S",
+      "ids": [
+        256,
+        260,
+        262
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 576,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "leading",
+      "printableWidthMM": 72.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B3S_A",
+      "displayName": "B3S A",
+      "ids": [
+        275
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 576,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 72.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B3S_P",
+      "displayName": "B3S P",
+      "ids": [
+        272
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 576,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 72.0,
+      "maxLengthMM": 350.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B4",
+      "displayName": "B4",
+      "ids": [
+        6656
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 832,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 104.0,
+      "maxLengthMM": 350.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B4_PRO",
+      "displayName": "B4 Pro",
+      "ids": [
+        6657
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 1229,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 104.0,
+      "maxLengthMM": 350.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B50",
+      "displayName": "B50",
+      "ids": [
+        51713
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 400,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "perforated"
+      ],
+      "densityMin": 6,
+      "densityMax": 15,
+      "densityDefault": 10,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "trailing",
+      "printableWidthMM": 50.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "B50W",
+      "displayName": "B50W",
+      "ids": [
+        51714
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "perforated"
+      ],
+      "densityMin": 6,
+      "densityMax": 15,
+      "densityDefault": 10,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "trailing",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "BETTY",
+      "displayName": "BETTY",
+      "ids": [
+        2561
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 192,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 3,
+      "densityDefault": 2,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 24.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 25.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "C1",
+      "displayName": "C1",
+      "ids": [
+        5120
+      ],
+      "dpi": 300,
+      "printDirection": "left",
+      "printheadPixels": 178,
+      "paperTypes": [
+        "continuous"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "d110mV4",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 15.0,
+      "maxLengthMM": 50.0,
+      "defaultLabelWidthMM": 12.0,
+      "defaultLabelHeightMM": 40.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "D101",
+      "displayName": "D101",
+      "ids": [
+        2560
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 192,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 3,
+      "densityDefault": 2,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 24.0,
+      "maxLengthMM": 100.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 25.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "D11",
+      "displayName": "D11",
+      "ids": [
+        512
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 96,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 3,
+      "densityDefault": 2,
+      "printTaskFamily": "d11V1",
+      "printTaskFamilyByProtocolVersion": {
+        "1": "d110",
+        "2": "d110"
+      },
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 100.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 12.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "D110",
+      "displayName": "D110",
+      "ids": [
+        2304,
+        2305
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 96,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 3,
+      "densityDefault": 2,
+      "printTaskFamily": "d110",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 100.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 12.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "D110_M",
+      "displayName": "D110 M",
+      "ids": [
+        2320
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 96,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {
+        "4": "d110mV4"
+      },
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 100.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 12.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "D11S",
+      "displayName": "D11S",
+      "ids": [
+        514
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 96,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 3,
+      "densityDefault": 2,
+      "printTaskFamily": "d11V1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 75.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 12.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "D11_H",
+      "displayName": "D11 H",
+      "ids": [
+        528
+      ],
+      "dpi": 300,
+      "printDirection": "left",
+      "printheadPixels": 142,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "d110mV4",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 12.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "D11_PRO",
+      "displayName": "D11 Pro",
+      "ids": [
+        531
+      ],
+      "dpi": 300,
+      "printDirection": "left",
+      "printheadPixels": 142,
+      "paperTypes": [
+        "transparent",
+        "withGaps"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 12.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "EP1C",
+      "displayName": "EP1C",
+      "ids": [
+        5121
+      ],
+      "dpi": 300,
+      "printDirection": "left",
+      "printheadPixels": 178,
+      "paperTypes": [
+        "continuous"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "d110mV4",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 15.0,
+      "maxLengthMM": 50.0,
+      "defaultLabelWidthMM": 12.0,
+      "defaultLabelHeightMM": 40.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "EP2M_H",
+      "displayName": "EP2M H",
+      "ids": [
+        4610
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 567,
+      "paperTypes": [
+        "withGaps",
+        "transparent",
+        "black",
+        "blackMarkGap"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "EP3M",
+      "displayName": "EP3M",
+      "ids": [
+        6402
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 851,
+      "paperTypes": [
+        "withGaps",
+        "transparent",
+        "black",
+        "blackMarkGap"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 72.0,
+      "maxLengthMM": 350.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "ET10",
+      "displayName": "ET10",
+      "ids": [
+        5376
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 1600,
+      "paperTypes": [
+        "continuous"
+      ],
+      "densityMin": 3,
+      "densityMax": 3,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 200.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 200.0,
+      "defaultLabelHeightMM": 200.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "FUST",
+      "displayName": "FUST",
+      "ids": [
+        513
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 96,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 12.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "H1",
+      "displayName": "H1",
+      "ids": [
+        3840
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 96,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 3,
+      "densityDefault": 2,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 12.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "H1S",
+      "displayName": "H1S",
+      "ids": [
+        4352
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 96,
+      "paperTypes": [
+        "withGaps",
+        "continuous",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 3,
+      "densityDefault": 2,
+      "printTaskFamily": "h1s",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 15.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "HI_D110",
+      "displayName": "HI D110",
+      "ids": [
+        2305
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 120,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 3,
+      "densityDefault": 2,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 100.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 12.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "HI_NB_D11",
+      "displayName": "HI NB D11",
+      "ids": [
+        512
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 120,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 3,
+      "densityDefault": 2,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 100.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 12.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "JCB3S",
+      "displayName": "JCB3S",
+      "ids": [
+        256
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 576,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "leading",
+      "printableWidthMM": 72.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "JC_M90",
+      "displayName": "JC M90",
+      "ids": [
+        51461
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "perforated"
+      ],
+      "densityMin": 6,
+      "densityMax": 15,
+      "densityDefault": 10,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "trailing",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "K2",
+      "displayName": "K2",
+      "ids": [
+        6144
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 448,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 56.0,
+      "maxLengthMM": 300.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "K3",
+      "displayName": "K3",
+      "ids": [
+        4864
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 640,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 80.0,
+      "maxLengthMM": 300.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "K3_ITD",
+      "displayName": "K3 ITD",
+      "ids": [
+        4868
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 640,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 80.0,
+      "maxLengthMM": 300.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "K3_W",
+      "displayName": "K3 W",
+      "ids": [
+        4865
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 640,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 80.0,
+      "maxLengthMM": 300.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "K4",
+      "displayName": "K4",
+      "ids": [
+        7168
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 832,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 15,
+      "densityDefault": 7,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 104.0,
+      "maxLengthMM": 300.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "M2_H",
+      "displayName": "M2 H",
+      "ids": [
+        4608
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 567,
+      "paperTypes": [
+        "withGaps",
+        "transparent",
+        "black",
+        "blackMarkGap"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 240.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "M3",
+      "displayName": "M3",
+      "ids": [
+        6400
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 851,
+      "paperTypes": [
+        "withGaps",
+        "transparent",
+        "black",
+        "blackMarkGap"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 72.0,
+      "maxLengthMM": 350.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "MP3K",
+      "displayName": "MP3K",
+      "ids": [
+        4866
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 640,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 80.0,
+      "maxLengthMM": 300.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "MP3K_W",
+      "displayName": "MP3K W",
+      "ids": [
+        4867
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 640,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 80.0,
+      "maxLengthMM": 300.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "N1",
+      "displayName": "N1",
+      "ids": [
+        3586
+      ],
+      "dpi": 203,
+      "printDirection": "left",
+      "printheadPixels": 96,
+      "paperTypes": [
+        "withGaps",
+        "heatShrinkTube",
+        "transparent",
+        "blackMarkGap",
+        "continuous"
+      ],
+      "densityMin": 1,
+      "densityMax": 3,
+      "densityDefault": 2,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 12.0,
+      "maxLengthMM": 120.0,
+      "defaultLabelWidthMM": 30.0,
+      "defaultLabelHeightMM": 12.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "P1",
+      "displayName": "P1",
+      "ids": [
+        1024
+      ],
+      "dpi": 300,
+      "printDirection": "left",
+      "printheadPixels": 697,
+      "paperTypes": [
+        "pvcTag"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 59.0,
+      "maxLengthMM": 150.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "P18",
+      "displayName": "P18",
+      "ids": [
+        1026
+      ],
+      "dpi": 300,
+      "printDirection": "left",
+      "printheadPixels": 662,
+      "paperTypes": [
+        "pvcTag"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 56.0,
+      "maxLengthMM": 150.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "P1S",
+      "displayName": "P1S",
+      "ids": [
+        1025
+      ],
+      "dpi": 300,
+      "printDirection": "left",
+      "printheadPixels": 662,
+      "paperTypes": [
+        "pvcTag"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 56.0,
+      "maxLengthMM": 150.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 90
+    },
+    {
+      "model": "S1",
+      "displayName": "S1",
+      "ids": [
+        51458
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "perforated"
+      ],
+      "densityMin": 6,
+      "densityMax": 15,
+      "densityDefault": 10,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "leading",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "S3",
+      "displayName": "S3",
+      "ids": [
+        51460
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "perforated"
+      ],
+      "densityMin": 6,
+      "densityMax": 15,
+      "densityDefault": 10,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "leading",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "S6",
+      "displayName": "S6",
+      "ids": [
+        261,
+        259,
+        258,
+        257
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 576,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "leading",
+      "printableWidthMM": 72.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "S6_P",
+      "displayName": "S6 P",
+      "ids": [
+        274
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 600,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 75.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "T2S",
+      "displayName": "T2S",
+      "ids": [
+        53250
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 832,
+      "paperTypes": [
+        "withGaps",
+        "black"
+      ],
+      "densityMin": 1,
+      "densityMax": 20,
+      "densityDefault": 15,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 104.0,
+      "maxLengthMM": 280.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "T6",
+      "displayName": "T6",
+      "ids": [
+        51715
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "perforated"
+      ],
+      "densityMin": 6,
+      "densityMax": 15,
+      "densityDefault": 10,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "trailing",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "T7",
+      "displayName": "T7",
+      "ids": [
+        51717
+      ],
+      "dpi": 203,
+      "printDirection": "top",
+      "printheadPixels": 384,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "perforated"
+      ],
+      "densityMin": 6,
+      "densityMax": 15,
+      "densityDefault": 10,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "trailing",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "T8",
+      "displayName": "T8",
+      "ids": [
+        51718
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 567,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "continuous",
+        "perforated"
+      ],
+      "densityMin": 6,
+      "densityMax": 15,
+      "densityDefault": 10,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "trailing",
+      "printableWidthMM": 48.0,
+      "maxLengthMM": 200.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": false,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "T8S",
+      "displayName": "T8S",
+      "ids": [
+        2053
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 851,
+      "paperTypes": [
+        "withGaps"
+      ],
+      "densityMin": 1,
+      "densityMax": 15,
+      "densityDefault": 10,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 72.0,
+      "maxLengthMM": 120.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "TP2M_H",
+      "displayName": "TP2M H",
+      "ids": [
+        4609
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 591,
+      "paperTypes": [
+        "withGaps",
+        "black",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 5,
+      "densityDefault": 3,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 50.0,
+      "maxLengthMM": 240.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    },
+    {
+      "model": "Z401",
+      "displayName": "Z401",
+      "ids": [
+        2051
+      ],
+      "dpi": 300,
+      "printDirection": "top",
+      "printheadPixels": 851,
+      "paperTypes": [
+        "withGaps",
+        "transparent"
+      ],
+      "densityMin": 1,
+      "densityMax": 15,
+      "densityDefault": 10,
+      "printTaskFamily": "b1",
+      "printTaskFamilyByProtocolVersion": {},
+      "supportTier": "untested",
+      "printAlignment": "centre",
+      "printableWidthMM": 72.0,
+      "maxLengthMM": 240.0,
+      "defaultLabelWidthMM": 50.0,
+      "defaultLabelHeightMM": 30.0,
+      "supportsCalibration": true,
+      "printRotationDegrees": 0
+    }
+  ],
+  "specSource": "Printhead pixels, print direction and task families from the niimbluelib community table. Printable and stock widths, maximum length, default stock size, print alignment, density range and calibration support from NIIMBOT's published device list at oss-print.niimbot.com. Support tiers are BetterNiim's own and record only what has been run on real hardware."
+}

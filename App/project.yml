@@ -1,0 +1,128 @@
+name: BetterNiim
+
+options:
+  bundleIdPrefix: place.slop
+  deploymentTarget:
+    iOS: "26.0"
+    macOS: "26.0"
+  createIntermediateGroups: true
+  groupSortPosition: top
+  generateEmptyDirectories: false
+
+configs:
+  Debug: debug
+  Release: release
+
+# Signing lives in an xcconfig so a clone builds with no developer account and
+# no edits to tracked files. See Config/Signing.xcconfig.
+configFiles:
+  Debug: ../Config/Signing.xcconfig
+  Release: ../Config/Signing.xcconfig
+
+settings:
+  base:
+    SWIFT_VERSION: "6.0"
+    SWIFT_STRICT_CONCURRENCY: complete
+    MARKETING_VERSION: "1.0"
+    CURRENT_PROJECT_VERSION: "1"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+    DEAD_CODE_STRIPPING: YES
+    # Xcode 27 derives a Swift symbol from every string-catalogue key and fails
+    # the build for any key it cannot turn into an identifier. Plenty of ours
+    # are legitimately not identifiers -- "%lld", "×", "{{%@}}" -- and the app
+    # looks strings up by key, never by generated symbol.
+    STRING_CATALOG_GENERATE_SYMBOLS: NO
+  configs:
+    Debug:
+      SWIFT_ACTIVE_COMPILATION_CONDITIONS: DEBUG
+      ENABLE_TESTABILITY: YES
+    Release:
+      SWIFT_COMPILATION_MODE: wholemodule
+
+# The whole app is a thin shell over the BetterNiimUI package, so that
+# everything below the views can be tested without a simulator.
+packages:
+  BetterNiim:
+    path: ..
+
+targets:
+  BetterNiim:
+    type: application
+    supportedDestinations: [iOS, macOS]
+    sources:
+      - path: BetterNiim
+    dependencies:
+      - package: BetterNiim
+        product: BetterNiimUI
+    info:
+      path: BetterNiim/Info.plist
+      properties:
+        CFBundleDisplayName: BetterNiim
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        LSApplicationCategoryType: public.app-category.productivity
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations~ipad:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationPortraitUpsideDown
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        UISupportedInterfaceOrientations~iphone:
+          - UIInterfaceOrientationPortrait
+          - UIInterfaceOrientationLandscapeLeft
+          - UIInterfaceOrientationLandscapeRight
+        ITSAppUsesNonExemptEncryption: false
+        NSBluetoothAlwaysUsageDescription: >-
+          BetterNiim connects to your label printer over Bluetooth. It talks to
+          the printer only, and sends nothing anywhere else.
+        NSPhotoLibraryUsageDescription: >-
+          Choose a photo to put on a label.
+        NSCameraUsageDescription: >-
+          Take a photo to put on a label.
+    entitlements:
+      path: BetterNiim/BetterNiim.entitlements
+      properties:
+        com.apple.security.app-sandbox: true
+        com.apple.security.files.user-selected.read-write: true
+        com.apple.security.device.bluetooth: true
+        com.apple.security.network.client: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: place.slop.betterniim
+        INFOPLIST_KEY_CFBundleDisplayName: BetterNiim
+        GENERATE_INFOPLIST_FILE: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ENABLE_PREVIEWS: YES
+        SUPPORTS_MACCATALYST: NO
+        CODE_SIGN_ENTITLEMENTS: BetterNiim/BetterNiim.entitlements
+
+  BetterNiimUITests:
+    type: bundle.ui-testing
+    supportedDestinations: [iOS, macOS]
+    sources:
+      - path: BetterNiimUITests
+    dependencies:
+      - target: BetterNiim
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: place.slop.betterniim.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: BetterNiim
+
+schemes:
+  BetterNiim:
+    build:
+      targets:
+        BetterNiim: all
+        BetterNiimUITests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      # No explicit coverage target list: the UI tests exercise the
+      # BetterNiimUI package, and naming only the app target would report the
+      # three lines of the app shell and nothing else.
+      gatherCoverageData: true
+      targets:
+        - BetterNiimUITests

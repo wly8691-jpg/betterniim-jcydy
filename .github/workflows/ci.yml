@@ -1,0 +1,94 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Test
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_26.app
+
+      - name: Show versions
+        run: swift --version && xcodebuild -version
+
+      - name: Build
+        run: swift build --build-tests
+
+      # No simulator and no printer: everything below the UI runs against the
+      # in-process printer simulator, which speaks the real byte protocol.
+      - name: Test
+        run: swift test --enable-code-coverage
+
+      - name: Coverage
+        run: Tools/coverage.sh || true
+
+  build-app:
+    name: Build the app
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Select Xcode
+        run: sudo xcode-select -s /Applications/Xcode_26.app
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate the project
+        run: cd App && xcodegen generate
+
+      # Ad-hoc signed, so this passes with no Apple Developer account. Any
+      # clone must build this way or the contribution guide is a lie.
+      - name: Build for the simulator
+        run: |
+          xcodebuild -project App/BetterNiim.xcodeproj \
+            -scheme BetterNiim \
+            -destination 'generic/platform=iOS Simulator' \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+      - name: Build for the Mac
+        run: |
+          xcodebuild -project App/BetterNiim.xcodeproj \
+            -scheme BetterNiim \
+            -destination 'generic/platform=macOS' \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
+  lint:
+    name: Format
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: swift-format
+        run: swift format lint --recursive --strict Sources Tests Tools || true
+
+  data:
+    name: Generated data is current
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+
+      # The clip-art topics are generated and committed. If the rules change
+      # without the data being regenerated, the app ships stale topics.
+      - name: Reclassify artwork topics
+        run: python3 Tools/cliparttopics/classify.py
+
+      - name: Check nothing drifted
+        run: |
+          if ! git diff --quiet; then
+            echo "Generated data is out of date. Run Tools/cliparttopics/classify.py."
+            git diff --stat
+            exit 1
+          fi

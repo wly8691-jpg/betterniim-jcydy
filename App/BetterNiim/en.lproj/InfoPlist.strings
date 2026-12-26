@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "BetterNiim";
+"CFBundleName" = "BetterNiim";
+"NSBluetoothAlwaysUsageDescription" = "BetterNiim connects to your label printer over Bluetooth. It talks to the printer only, and sends nothing anywhere else.";
+"NSCameraUsageDescription" = "Take a photo to put on a label.";
+"NSPhotoLibraryUsageDescription" = "Choose a photo to put on a label.";

@@ -1,0 +1,36 @@
+# Xcode
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Generated Xcode project (regenerate with `make project`)
+App/BetterNiim.xcodeproj/
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Package.resolved
+
+# Local, machine-specific signing configuration
+Config/Local.xcconfig
+
+# The generated clipart catalogue IS committed: a clone must build and run
+# with no network and no asset pipeline. See docs/ARTWORK.md.
+
+# Vendor caches used by the asset pipeline
+Tools/stencilgen/.cache/
+
+# macOS
+.DS_Store
+
+# Test output
+*.xcresult
+coverage/

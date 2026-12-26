@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "BetterNiim";
+"CFBundleName" = "BetterNiim";
+"NSBluetoothAlwaysUsageDescription" = "BetterNiim se connecte à votre imprimante d’étiquettes en Bluetooth. Il communique uniquement avec l’imprimante et n’envoie rien ailleurs.";
+"NSCameraUsageDescription" = "Prenez une photo à mettre sur une étiquette.";
+"NSPhotoLibraryUsageDescription" = "Choisissez une photo à mettre sur une étiquette.";
