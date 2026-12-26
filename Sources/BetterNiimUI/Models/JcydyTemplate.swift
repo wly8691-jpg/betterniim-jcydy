@@ -1,5 +1,6 @@
 import Foundation
 import LabelKit
+import NiimbotKit
 
 /// 精臣云打印（JCYDY）模板 JSON → `LabelDocument`
 ///
